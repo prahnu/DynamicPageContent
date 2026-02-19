@@ -1,0 +1,104 @@
+.contentDisplay {
+	width: 100%;
+	max-width: 100%;
+}
+
+.header {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	margin-bottom: 20px;
+	flex-wrap: wrap;
+	gap: 16px;
+
+	h2 {
+		margin: 0;
+		font-size: 20px;
+		font-weight: 600;
+
+		@media (min-width: 1024px) {
+			font-size: 24px;
+		}
+	}
+}
+
+.configureButton {
+	padding: 8px 16px;
+	background-color: #0078d4;
+	color: white;
+	border: none;
+	border-radius: 4px;
+	cursor: pointer;
+	font-size: 14px;
+
+	&:hover {
+		background-color: #106ebe;
+	}
+}
+
+.noItems {
+	text-align: center;
+	color: #666;
+	font-size: 14px;
+}
+
+.itemsContainer {
+	display: flex;
+	flex-direction: column;
+	gap: 20px;
+	width: 100%;
+
+	@media (min-width: 1024px) {
+		gap: 24px;
+	}
+}
+
+.itemCard {
+	width: 100%;
+	box-sizing: border-box;
+}
+
+.itemMetadata {
+	margin-bottom: 15px;
+
+	h3 {
+		margin: 0 0 15px 0;
+		color: #333;
+		font-size: 18px;
+		font-weight: 600;
+	}
+}
+
+.metadataField {
+	margin-bottom: 10px;
+	font-size: 14px;
+
+	strong {
+		color: #323130;
+	}
+}
+
+.itemContent {
+	width: 100%;
+	box-sizing: border-box;
+
+	@media (min-width: 1024px) {
+		// padding: 20px;
+	}
+
+	& > * {
+		margin: 0;
+		max-width: 100%;
+	}
+
+	img {
+		max-width: 100%;
+		height: auto;
+	}
+
+	table {
+		width: 100%;
+		overflow-x: auto;
+		display: block;
+	}
+}

@@ -1,0 +1,16 @@
+{
+	"$schema": "https://developer.microsoft.com/json-schemas/core-build/copy-assets.schema.json",
+	"deployCdnPath": "temp/deploy",
+	"copyAssets": [
+		{
+			"glob": "**/*.min.js",
+			"src": "node_modules/monaco-editor/min/vs",
+			"dest": "lib/monaco-editor/min/vs"
+		},
+		{
+			"glob": "**/*.css",
+			"src": "node_modules/monaco-editor/min/vs",
+			"dest": "lib/monaco-editor/min/vs"
+		}
+	]
+}

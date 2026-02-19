@@ -1,0 +1,99 @@
+@keyframes shimmer {
+	0% {
+		background-position: -1000px 0;
+	}
+	100% {
+		background-position: 1000px 0;
+	}
+}
+
+@keyframes fadeOut {
+	from {
+		opacity: 1;
+	}
+	to {
+		opacity: 0;
+	}
+}
+
+.skeletonContainer {
+	width: 100%;
+	padding: 20px;
+	animation: fadeIn 0.3s ease-in-out;
+}
+
+.skeletonCard {
+	background: transparent;
+	padding: 20px;
+	margin-bottom: 24px;
+
+	&:last-child {
+		margin-bottom: 0;
+	}
+}
+
+.skeletonHeader {
+	margin-bottom: 16px;
+}
+
+.skeletonTitle,
+.skeletonSubtitle,
+.skeletonLine,
+.skeletonButton {
+	background: linear-gradient(
+		90deg,
+		rgba(240, 240, 240, 0.4) 25%,
+		rgba(224, 224, 224, 0.6) 50%,
+		rgba(240, 240, 240, 0.4) 75%
+	);
+	background-size: 1000px 100%;
+	animation: shimmer 2s infinite linear;
+	border-radius: 4px;
+	opacity: 0.7;
+}
+
+.skeletonTitle {
+	height: 24px;
+	width: 60%;
+	margin-bottom: 12px;
+}
+
+.skeletonSubtitle {
+	height: 16px;
+	width: 40%;
+}
+
+.skeletonContent {
+	margin-bottom: 16px;
+}
+
+.skeletonLine {
+	height: 14px;
+	width: 100%;
+	margin-bottom: 10px;
+
+	&:last-child {
+		margin-bottom: 0;
+	}
+}
+
+.skeletonFooter {
+	display: flex;
+	gap: 12px;
+	margin-top: 16px;
+}
+
+.skeletonButton {
+	height: 32px;
+	width: 100px;
+	border-radius: 4px;
+}
+
+@keyframes fadeIn {
+	from {
+		opacity: 0;
+	}
+	to {
+		opacity: 1;
+	}
+}

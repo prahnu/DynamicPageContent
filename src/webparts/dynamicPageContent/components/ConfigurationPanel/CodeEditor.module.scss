@@ -1,0 +1,90 @@
+.codeEditorContainer {
+	border: 1px solid #3e3e42;
+	border-radius: 4px;
+	overflow: hidden;
+	background-color: #1e1e1e;
+}
+
+.editorToolbar {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	padding: 8px 12px;
+	background-color: #2d2d30;
+	border-bottom: 1px solid #3e3e42;
+	gap: 12px;
+	flex-wrap: wrap;
+}
+
+.formatButton {
+	padding: 6px 12px;
+	background-color: #0e639c;
+	color: white;
+	border: none;
+	border-radius: 3px;
+	cursor: pointer;
+	font-size: 12px;
+	font-weight: 500;
+	transition: background-color 0.2s;
+	white-space: nowrap;
+
+	&:hover:not(:disabled) {
+		background-color: #1177bb;
+	}
+
+	&:disabled {
+		background-color: #3e3e42;
+		color: #858585;
+		cursor: not-allowed;
+	}
+
+	&:active:not(:disabled) {
+		background-color: #0d5a8f;
+	}
+}
+
+.editorInfo {
+	font-size: 11px;
+	color: #cccccc;
+	font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.editorWrapper {
+	overflow: auto;
+	position: relative;
+}
+
+.editorContent {
+	:global {
+		.npm__react-simple-code-editor__textarea,
+		.npm__react-simple-code-editor__textarea:focus {
+			outline: none !important;
+			caret-color: #d4d4d4 !important;
+		}
+
+		pre {
+			margin: 0;
+			padding: 0;
+		}
+	}
+}
+
+.editorTextarea {
+	outline: none !important;
+	caret-color: #d4d4d4 !important;
+
+	&:focus {
+		outline: none !important;
+	}
+}
+
+@media (max-width: 640px) {
+	.editorToolbar {
+		flex-direction: column;
+		align-items: flex-start;
+	}
+
+	.formatButton {
+		width: 100%;
+	}
+}

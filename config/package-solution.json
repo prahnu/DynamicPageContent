@@ -1,0 +1,40 @@
+{
+	"$schema": "https://developer.microsoft.com/json-schemas/spfx-build/package-solution.schema.json",
+	"solution": {
+		"name": "dynamic-page-content-client-side-solution",
+		"id": "f7699367-c57d-47ea-a230-b3c164eb7c7e",
+		"version": "1.0.0.0",
+		"includeClientSideAssets": true,
+		"skipFeatureDeployment": true,
+		"isDomainIsolated": false,
+		"developer": {
+			"name": "",
+			"websiteUrl": "",
+			"privacyUrl": "",
+			"termsOfUseUrl": "",
+			"mpnId": "Undefined-1.17.4"
+		},
+		"metadata": {
+			"shortDescription": {
+				"default": "Dynamic Page Content description"
+			},
+			"longDescription": {
+				"default": "Dynamic Page Content description"
+			},
+			"screenshotPaths": [],
+			"videoUrl": "",
+			"categories": []
+		},
+		"features": [
+			{
+				"title": "dynamic-page-content Feature",
+				"description": "The feature that activates elements of the dynamic-page-content solution.",
+				"id": "f7b8cac9-5eec-409c-98ab-8215a56add3f",
+				"version": "1.0.0.0"
+			}
+		],
+	},
+	"paths": {
+		"zippedPackage": "solution/dynamic-page-content.sppkg"
+	}
+}
